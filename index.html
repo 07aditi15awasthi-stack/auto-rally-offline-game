@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#17251c" />
+    <link rel="manifest" href="manifest.json" />
+    <title>Auto Rally</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="game-header">
+        <div>
+          <p class="eyebrow">A tiny offline racing game</p>
+          <h1>Auto Rally</h1>
+        </div>
+        <p class="status"><span class="status-dot"></span> Ready to drive</p>
+      </header>
+
+      <section class="game-panel" aria-label="Auto Rally game">
+        <canvas id="game-canvas" aria-label="A car on a road"></canvas>
+        <div class="touch-controls" aria-label="Touch game controls">
+          <div class="steering-controls">
+            <button type="button" data-action="left" aria-label="Steer left">← Left</button>
+            <button type="button" data-action="right" aria-label="Steer right">Right →</button>
+          </div>
+          <div class="speed-controls">
+            <button type="button" data-action="brake" aria-label="Brake">Brake</button>
+            <button type="button" data-action="gas" aria-label="Accelerate">Gas ▲</button>
+          </div>
+        </div>
+        <div class="utility-controls">
+          <button type="button" id="start-button">Start Race</button>
+          <button type="button" id="sound-toggle" aria-pressed="false">Sound: On</button>
+          <button type="button" id="restart-button">Restart Race</button>
+        </div>
+        <p class="hint">Keyboard: ← → or A / D to change lanes; ↑ / W for gas; ↓ / S for brake. Phone: tap the buttons. Collect coins and shields.</p>
+      </section>
+
+      <footer class="game-footer">
+        <span>Project 1 · Auto Rally</span>
+        <span>Made with HTML, CSS, and JavaScript</span>
+      </footer>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
